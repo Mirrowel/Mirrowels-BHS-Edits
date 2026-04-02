@@ -273,4 +273,11 @@
 		<text>This option makes it possible to safely uninstall the addon.\n1) Enable it\n2) Load a game if you haven't already\n3) Make sure all items were removed\n4) Make a save, exit and disable the addon</text>
 	</string>
 
+	<string id="ui_mcm_body_health_system_chance_damage_on_footstep">
+		<text>Chance to receive damage on sprinting</text>
+	</string>
+	<string id="ui_mcm_body_health_system_chance_damage_on_footstep_desc">
+		<text>Damages the actor when sprinting with broken legs</text>
+	</string>
+
 </string_table>

@@ -275,5 +275,11 @@
 		<text>Эта опция позволяет безопасно удалить аддон.\n1) Включите опцию\n2) Загрузите игру, если вы этого еще не сделали\n3) Убедитесь, что все предметы были удалены\n4) Сохранитесь, выйдите и отключите аддон</text>
 	</string>
 
+	<string id="ui_mcm_body_health_system_chance_damage_on_footstep">
+		<text>Шанс получить урон при беге</text>
+	</string>
+	<string id="ui_mcm_body_health_system_chance_damage_on_footstep_desc">
+		<text>Наносит урон персонажу при беге со сломанными ногами</text>
+	</string>
 
 </string_table>
