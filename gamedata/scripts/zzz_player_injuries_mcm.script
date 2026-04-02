@@ -36,7 +36,8 @@ local defaults = {
 	["DAMAGE_MULT"] = 3.5,
 	["FALL_MULT"] = 2.0,
 	["BHS_EXPERIMENTAL_MODE"] = false,
-	["BHS_BLEEDTHROUGH"] = true
+	["BHS_BLEEDTHROUGH"] = true,
+	["chance_damage_on_footstep"] = 35
 }
 
 function get_config(key)
@@ -59,6 +60,7 @@ function on_mcm_load()
 			{id = "arm_animation_power", type = "track", val = 2, min=0.1,max=2,step=0.1, def = 1},
 			{id = "head_penalty_minimum_hp", type = "track", val = 2, min=1,max=20,step=1, def = 12},
 			{id = "head_animation_power", type = "track", val = 2, min=0.1,max=2,step=0.1, def = 1},
+			{id = "chance_damage_on_footstep", type = "track", val = 2, min=1,max=100,step=1, def = 35},
 			{id = "divider", type = "line"},
 			{id = "NEW_OPTIONS", type = "desc", clr = {200, 200, 255, 200}, text = "ui_mcm_body_health_system_NEW_OPTIONS"},
 			{id = "divider", type = "line"},
